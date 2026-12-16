@@ -518,6 +518,7 @@ TrustedBy	src/components/TrustedBy.jsx	/^const TrustedBy = () => {$/;"	f
 Vector	src/assets/close_icon.svg	/^<svg viewBox="0 0 24 24" fill="none" xmlns="http:\/\/www.w3.org\/2000\/svg"><g id="SVGRepo_bgCar/;"	i
 Vector	src/assets/menu_icon.svg	/^<svg viewBox="0 0 24 24" fill="none" xmlns="http:\/\/www.w3.org\/2000\/svg"><g id="SVGRepo_bgCar/;"	i
 Vercel (Recommended)	README.md	/^### Vercel (Recommended)$/;"	S	section:AGENCY AI 🤖""Deployment
+WebPort-Spcia	README.md	/^# WebPort-Spcia$/;"	c
 WebkitBackfaceVisibility	src/components/curvedCarousal.jsx	/^    WebkitBackfaceVisibility: 'hidden',$/;"	p	property:styles.card
 acorn	package-lock.json	/^        "acorn": "^6.0.0 || ^7.0.0 || ^8.0.0"$/;"	s	object:packages.node_modules/acorn-jsx.peerDependencies
 acorn	package-lock.json	/^        "acorn": "^8.15.0",$/;"	s	object:packages.node_modules/espree.dependencies

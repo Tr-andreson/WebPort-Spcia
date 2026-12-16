@@ -19,8 +19,15 @@ const Footer = ({ theme }) => {
           viewport={{ once: true }}
           className="space-y-5 text-sm text-gray-700 dark:text-gray-400"
         >
+			{/* 
           <img
             src={theme === "dark" ? assets.logo_dark : assets.logo}
+            alt="logo"
+            className="w-32 sm:w-44"
+          />
+			*/}
+          <img
+            src={"./logo.png"}
             alt="logo"
             className="w-32 sm:w-44"
           />
@@ -88,16 +95,6 @@ const Footer = ({ theme }) => {
         className="pb-6 text-sm text-gray-500 flex justify-center sm:justify-between gap-4 flex-wrap"
       >
         <p>Copyright 2025 © agency.ai - All Rights Reserved.</p>
-        <p>
-          Made with ❤️ by{" "}
-          <a
-            className="text-primary font-extrabold text-base hover:text-primary/50"
-            href="https://elyse502.github.io/Elysee-Portfolio"
-            target="_blank"
-          >
-            <em>ElyséeDev</em>
-          </a>
-        </p>
         <div className="flex items-center justify-between gap-4">
           <img src={assets.facebook_icon} alt="facebook" />
           <img src={assets.twitter_icon} alt="twitter" />
