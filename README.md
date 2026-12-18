@@ -321,5 +321,33 @@ _Built with ❤️ using modern web technologies._
 
 
 
+
 http://172.27.107.6:5173/
 # WebPort-Spcia
+
+
+what i want for my ui design to look like
+
+choose a font
+all static
+what deployment version to choose from
+
+
+
+
+
+------------ ui --------------
+
+change or improve this testimonial component ( use a verry minamlist version )
+
+add contact us page
+about us page
+career page (hide for now)
+portfolio page
+
+--- Got Questions ----
+questions component
+
+
+card image change
+loading screen

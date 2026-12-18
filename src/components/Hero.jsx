@@ -16,7 +16,7 @@ const Hero = () => {
         className="inline-flex items-center gap-2 border border-gray-300 p-1.5 pr-4 rounded-full"
       >
         <img className="w-20" src={assets.group_profile} alt="group-profile" />
-        <p className="text-xs font-medium">Trusted by 10k+ people</p>
+        <p className="text-xs font-medium">More Than 100+ experiences created</p>
       </motion.div>
 
       <motion.h1
@@ -24,13 +24,12 @@ const Hero = () => {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.8 }}
         viewport={{ once: true }}
-        className="text-4xl sm:text-5xl md:text-6xl xl:text-[84px] font-medium xl:leading-[95px] max-w-5xl"
+        className="text-4xl sm:text-5xl md:text-6xl xl:text-[84px] font-medium xl:leading-[95px]"
       >
-        Turning imagination into{" "}
-        <span className="bg-gradient-to-r from-[#5044E5] to-[#4d8cea] bg-clip-text text-transparent">
-          digital
-        </span>{" "}
-        impact.
+        Designed To Inspire 
+		<span className="pl-4 text-primary">
+			Created To Impress .
+		</span>
       </motion.h1>
 
       <motion.p
@@ -38,10 +37,9 @@ const Hero = () => {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 1 }}
         viewport={{ once: true }}
-        className="text-sm sm:text-lg font-medium text-gray-500 dark:text-white/75 max-w-4/5 sm:max-w-lg pb-3"
+        className="text-sm sm:text-lg font-medium text-gray-500 dark:text-white/75  sm:max-w-4xl pb-3"
       >
-        Creating meaningful connections and turning big ideas into interactive
-        digital experiences.
+			Bringing imagination to life through innovative design, immersive spaces, and exceptional event experiences.
       </motion.p>
 
       <motion.div

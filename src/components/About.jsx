@@ -39,16 +39,15 @@ export default function About() {
   }, []);
 
   const stats = [
-    { label: "Years Experience", val: "05", suffix: "+" },
+    { label: "Years Experience", val: "02", suffix: "+" },
     { label: "Projects Delivered", val: "100", suffix: "+" },
-    { label: "Active Support", val: "24", suffix: "/7" },
+    { label: "Creative Solutions", val: "360", suffix: "" },
   ];
 
   const highlights = [
-    // "Custom AI & Automation Workflows",
-    // "Scalable Full-Stack Cloud Architecture",
-    // "Conversion-Focused UI/UX Engineering",
-		""
+		"Every Project Tells a Story.",
+		"Every Experience Creates an Impact.",
+		"Every Detail Reflects Excellence.",
   ];
 
   return (
@@ -197,9 +196,9 @@ export default function About() {
                   : "from-blue-600 via-sky-500 to-indigo-600"
               }`}
             >
-              Intelligent Digital
+						Creative Experiences
             </span>{" "}
-            Experiences That Scale
+						That Leave an Impact
           </h2>
 
           <p
@@ -207,9 +206,8 @@ export default function About() {
               isDark ? "text-slate-300" : "text-slate-600"
             }`}
           >
-            We blend modern software engineering with applied artificial
-            intelligence to turn ambitious ideas into fast, resilient, and
-            user-loved products.
+Spica Creation is a full-service design studio offering innovative 2D and 
+	3D design solutions tailored for events, exhibitions, brand experiences, and marketing campaigns
           </p>
 
           <p
@@ -217,9 +215,7 @@ export default function About() {
               isDark ? "text-slate-400" : "text-slate-500"
             }`}
           >
-            Whether launching a flagship SaaS platform or automating complex
-            operations, our team obsesses over clean architecture, crisp motion,
-            and measurable business growth.
+From concept development to visual execution, we transform ambitious ideas into immersive and impactful creative experiences. We blend imagination, innovation, and attention to detail to bring brands to life.
           </p>
 
           {/* Feature Checklist */}

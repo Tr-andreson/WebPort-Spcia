@@ -1,20 +1,31 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 
+// const DEFAULT_IMAGES = [
+//   { id: 1, url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600&q=80', title: 'Yosemite Valley' },
+//   { id: 2, url: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80', title: 'Highland Peaks' },
+//   { id: 3, url: 'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&q=80', title: 'Misty Forest' },
+//   { id: 4, url: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=80', title: 'Golden Fog' },
+//   { id: 5, url: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80', title: 'Alpine Lake' },
+//   { id: 6, url: 'https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=600&q=80', title: 'Hidden Waterfall' },
+// ];
+
 const DEFAULT_IMAGES = [
-  { id: 1, url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600&q=80', title: 'Yosemite Valley' },
-  { id: 2, url: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80', title: 'Highland Peaks' },
-  { id: 3, url: 'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&q=80', title: 'Misty Forest' },
-  { id: 4, url: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=80', title: 'Golden Fog' },
-  { id: 5, url: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80', title: 'Alpine Lake' },
-  { id: 6, url: 'https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=600&q=80', title: 'Hidden Waterfall' },
+  { id: 1, url: './slider1/0.jpeg', title: 'Yosemite Valley' },
+  { id: 2, url: './slider1/1.jpeg', title: 'Yosemite Valley' },
+  { id: 3, url: './slider1/2.jpeg', title: 'Yosemite Valley' },
+  // { id: 4, url: './slider1/3.jpeg', title: 'Yosemite Valley' },
+  { id: 5, url: './slider1/4.jpeg', title: 'Yosemite Valley' },
+  { id: 6, url: './slider1/5.jpeg', title: 'Yosemite Valley' },
+  { id: 7, url: './slider1/6.jpeg', title: 'Yosemite Valley' },
 ];
+
 
 
 export default function CurvedCarousel({
   items = DEFAULT_IMAGES,
   autoScrollSpeed = 0.05,
-  cardWidth = 380,
-  cardHeight = 580,
+  cardWidth = 280,
+  cardHeight = 380,
 }) {
   const [radius, setRadius] = useState(650);
   const [activeCardWidth, setActiveCardWidth] = useState(cardWidth);

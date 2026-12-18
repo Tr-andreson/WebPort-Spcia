@@ -50,7 +50,7 @@ export default function Journey() {
     <section
       // id="journey"
       id="services"
-      className={`relative overflow-x-clip py-24 transition-colors duration-500 md:py-36 ${
+      className={`relative overflow-x-clip py-12 transition-colors duration-500 md:py-36 ${
         isDark ? "bg-slate-950 text-slate-100" : "bg-white text-slate-900"
       }`}
     >
@@ -59,30 +59,6 @@ export default function Journey() {
         <div className="text-center">
           <div className="mb-3 inline-flex items-center gap-3">
 
-            <button
-              type="button"
-              role="switch"
-              aria-checked={isDark}
-              onClick={() => setIsDark((prev) => !prev)}
-              className={`inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold transition ${
-                isDark
-                  ? "border-slate-700 bg-slate-800 text-slate-200 hover:border-cyan-400/60"
-                  : "border-slate-200 bg-slate-50 text-slate-700 hover:border-blue-300"
-              }`}
-            >
-              <span>{isDark ? "Dark" : "Light"}</span>
-              <span
-                className={`relative inline-flex h-4 w-8 items-center rounded-full transition-colors ${
-                  isDark ? "bg-cyan-500" : "bg-blue-600"
-                }`}
-              >
-                <span
-                  className={`inline-block h-3 w-3 transform rounded-full bg-white transition-transform ${
-                    isDark ? "translate-x-4" : "translate-x-1"
-                  }`}
-                />
-              </span>
-            </button>
           </div>
 
           <h2

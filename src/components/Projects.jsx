@@ -181,7 +181,7 @@ export default function Projects({ t = DEFAULT_T, data = projectsData }) {
     <section
       id="our-work"
       // id="projects"
-      className="relative overflow-hidden bg-[var(--bg-deep)] py-[60px] md:py-[120px]"
+      className="relative overflow-hidden bg-[var(--bg-deep)]"
     >
       <div className="mx-auto w-full max-w-[1200px] px-4">
         <div className="text-center">
@@ -212,7 +212,7 @@ export default function Projects({ t = DEFAULT_T, data = projectsData }) {
                   onClick={() => setFilter(cat.id)}
                   className={`flex cursor-pointer items-center gap-2 rounded-full border text-[0.65rem] font-bold transition-all duration-300 sm:text-[0.75rem] px-[10px] py-[4px] sm:px-[16px] sm:py-[6px] ${
                     isActive
-                      ? "border-[var(--primary-accent)] bg-[var(--primary-accent)] text-white shadow-[0_0_20px_rgba(37,99,235,0.3)] dark:shadow-[0_0_20px_rgba(0,242,255,0.3)]"
+                      ? "border-[var(--primary-accent)] bg-[var(--primary-accent)] text-black shadow-[0_0_20px_rgba(37,99,235,0.3)] dark:shadow-[0_0_20px_rgba(0,242,255,0.3)]"
                       : "border-[var(--glass-border)] bg-[var(--glass)] text-[var(--text-dim)] hover:border-[var(--primary-accent)]"
                   }`}
                 >

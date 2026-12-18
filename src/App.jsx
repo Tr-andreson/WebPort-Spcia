@@ -118,15 +118,12 @@ const App = () => {
         <Hero />
 				<About />
 				<Projects />
-        <TrustedBy />
 				<Journey />
         <Services />
 				<Skills />
 				{/* 
         <OurWork />
 				*/}
-        <Teams />
-				<Testimonials />
         <ContactUs />
         <Footer theme={theme} />
 

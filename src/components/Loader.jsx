@@ -209,8 +209,6 @@ const Loader = () => {
     >
       <AmbientGlow />
 
-			<Logo />
-
       <svg
         xmlns="http://www.w3.org/2000/svg"
         enableBackground="new 0 0 24 24"
@@ -230,7 +228,7 @@ const Loader = () => {
       </svg>
 
       <Text variants={textVariants} initial="hidden" animate="visible">
-        Вітаю | Hello | Cześć | Guten tag
+				Where Ideas Come Alive
       </Text>
 
       <QuoteBox>
@@ -242,7 +240,8 @@ const Loader = () => {
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.35, ease: 'easeOut' }}
           >
-            “{SPACIA_QUOTES[quoteIndex]}”
+						Thoughtfully imagined . Beautifully crafted .
+				
           </QuoteText>
         </AnimatePresence>
       </QuoteBox>
